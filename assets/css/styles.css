@@ -1,0 +1,82 @@
+body {
+    margin: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color:rgb(15, 15, 15)
+}
+
+nav {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+#login-button {
+    margin-left: auto;
+}
+
+#main-logo {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    max-width: 80vw;
+    height: auto;
+    transform: translate(-50%, -50%);
+}
+
+#margin-control {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    font-size: 15px;
+    font-family: 'RNS300';
+    font-variant-numeric: tabular-nums;
+}
+
+#margin-slider {
+    width: 120px;
+    margin: 0;
+}
+
+.clock {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.clock span {
+    display: block;
+}
+
+#clock-index.holiday-christmas strong,
+#clock-index.holiday-christmas span {
+    display: inline-block;
+    color: transparent;
+    background: linear-gradient(90deg, #e53935, #2e9d50);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#clock-index.holiday-halloween strong,
+#clock-index.holiday-halloween span {
+    display: inline-block;
+    color: transparent;
+    background: linear-gradient(90deg, #ff8c00, #9b59b6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@font-face {
+  font-family: "RNS300";
+  src: url("./assets/RNS300.TTF") format("TTF");
+}
+
+button {
+    cursor: pointer;
+}
