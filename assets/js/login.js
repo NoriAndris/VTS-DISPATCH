@@ -3,6 +3,7 @@ const button = document.getElementById("login-submit");
 
 const message = document.createElement("p");
 message.setAttribute("role", "alert");
+message.style.color = "red";
 button.after(message);
 
 async function submitLogin() {
